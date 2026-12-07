@@ -17,7 +17,7 @@ tmux attach -t nvda-cpi-watch
 Alternativ Standalone-Server testen:
 
 ```bash
-venv/bin/python server.py < /dev/null   # startet stdio-loop, EOF beendet
+venv/bin/python src/server.py < /dev/null   # startet stdio-loop, EOF beendet
 ```
 
 ## Tools
@@ -44,14 +44,14 @@ venv/bin/python server.py < /dev/null   # startet stdio-loop, EOF beendet
 ## Architektur
 
 ```
-server.py            ← MCP stdio, Tool-Registry, Dispatch, derivations
+src/server.py        ← MCP stdio, Tool-Registry, Dispatch, derivations
 ├── bls.py           ← BLS API client + CPI Release Schedule
 ├── finnhub.py       ← Finnhub client (Earnings + Economic Calendar)
 ├── clevelandfed.py  ← HTML scraper fuer Inflation Nowcasting
 ├── tradingview.py   ← TradingView calendar (consensus source, median)
 ├── forexfactory.py  ← ForexFactory feed (consensus source, median)
 ├── investing.py     ← Investing.com event-page scraper (consensus source, median)
-└── cache.py         ← File-Cache (TTL je Tool)
+└── cache.py         ← File-Cache (TTL je Tool, Dateien in cache/ am Repo-Root)
 ```
 
 **Core YoY Derivation:** Free APIs publizieren keinen direkten Core-CPI-YoY-Konsens (nur Core MoM). Wir berechnen es deterministisch:

@@ -2,7 +2,7 @@
   "mcpServers": {
     "nvda-cpi-watch": {
       "command": "venv/bin/python",
-      "args": ["server.py"]
+      "args": ["src/server.py"]
     }
   }
 }

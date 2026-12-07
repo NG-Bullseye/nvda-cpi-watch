@@ -7,11 +7,11 @@ Stand: 2026-05-11
 | Komponente | Status |
 |---|---|
 | Repo-Skeleton + venv + deps | done |
-| `bls.py` (Headline + Core, Schedule) | done |
-| `finnhub.py` (Earnings + Economic Calendar) | done |
-| `clevelandfed.py` (Nowcast scrape) | done, fragil |
-| `cache.py` (File-TTL) | done |
-| `server.py` (9 Tools, stdio) | done |
+| `src/bls.py` (Headline + Core, Schedule) | done |
+| `src/finnhub.py` (Earnings + Economic Calendar) | done |
+| `src/clevelandfed.py` (Nowcast scrape) | done, fragil |
+| `src/cache.py` (File-TTL) | done |
+| `src/server.py` (9 Tools, stdio) | done |
 | `.mcp.json` + `.env.example` | done |
 | README + vision | done |
 | Smoke-Test BLS live | done |
