@@ -1,4 +1,4 @@
-mcp
+mcp>=1.2,<2
 httpx
 python-dotenv
 beautifulsoup4
